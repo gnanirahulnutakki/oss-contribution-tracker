@@ -189,16 +189,14 @@
       },
       "cadence_exempt": false,
       "checks": {
-        "expected_gates": [
-          "EasyCLA"
-        ],
+        "expected_gates": [],
         "neutral": 0,
         "non_failing": 78,
         "passing": 78,
         "pending": 0,
         "skipped": 5,
         "successful": 73,
-        "total": 79,
+        "total": 78,
         "unexpected_failures": []
       },
       "draft": false,
@@ -303,10 +301,6 @@
         "unanswered_linked_issue_responses": 0,
         "unanswered_review_thread_replies": 0
       },
-      "base_drift": {
-        "behind": true,
-        "update_required": false
-      },
       "cadence_exempt": false,
       "checks": {
         "expected_gates": [],
@@ -328,9 +322,9 @@
       "linked_issue": {
         "assignees": [],
         "number": 170,
-        "state": "open"
+        "state": "closed"
       },
-      "merged_at": null,
+      "merged_at": "2026-11-21T10:03:53Z",
       "next_action": "All eight checks pass and no review thread or maintainer reply is outstanding; wait without pinging.",
       "number": 171,
       "own_review_count": 0,
@@ -338,12 +332,12 @@
       "repository": "oam-dev/cluster-gateway",
       "review_url": null,
       "role": "author",
-      "stage": "PR open",
+      "stage": "Merged",
       "started_at": "2026-07-13",
-      "state": "open",
+      "state": "closed",
       "tier": "legacy",
       "title": "fix(proxy): enforce managed credential precedence",
-      "updated_at": "2026-08-09T12:30:19Z",
+      "updated_at": "2026-11-21T10:03:53Z",
       "url": "https://github.com/oam-dev/cluster-gateway/pull/171",
       "workflows": {
         "action_required": 0,
@@ -859,12 +853,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 2,
-        "non_failing": 63,
-        "passing": 63,
+        "non_failing": 62,
+        "passing": 62,
         "pending": 0,
         "skipped": 11,
-        "successful": 50,
-        "total": 63,
+        "successful": 49,
+        "total": 62,
         "unexpected_failures": []
       },
       "draft": false,
@@ -1019,12 +1013,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 0,
-        "non_failing": 2,
-        "passing": 2,
+        "non_failing": 1,
+        "passing": 1,
         "pending": 0,
         "skipped": 0,
-        "successful": 2,
-        "total": 2,
+        "successful": 1,
+        "total": 1,
         "unexpected_failures": []
       },
       "draft": false,
@@ -1414,12 +1408,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 0,
-        "non_failing": 96,
-        "passing": 96,
+        "non_failing": 95,
+        "passing": 95,
         "pending": 0,
         "skipped": 2,
-        "successful": 94,
-        "total": 96,
+        "successful": 93,
+        "total": 95,
         "unexpected_failures": []
       },
       "draft": false,
@@ -1518,16 +1512,14 @@
       },
       "cadence_exempt": false,
       "checks": {
-        "expected_gates": [
-          "Vercel"
-        ],
+        "expected_gates": [],
         "neutral": 0,
         "non_failing": 12,
         "passing": 12,
         "pending": 0,
         "skipped": 0,
         "successful": 12,
-        "total": 14,
+        "total": 13,
         "unexpected_failures": [
           "lint (ubuntu-latest)"
         ]
@@ -1577,12 +1569,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 0,
-        "non_failing": 3,
-        "passing": 3,
+        "non_failing": 1,
+        "passing": 1,
         "pending": 0,
         "skipped": 0,
-        "successful": 3,
-        "total": 3,
+        "successful": 1,
+        "total": 1,
         "unexpected_failures": []
       },
       "draft": false,
@@ -2033,12 +2025,12 @@
       "repository": "kserve/kserve",
       "review_url": "https://github.com/kserve/kserve/pull/5917#pullrequestreview-4849628354",
       "role": "reviewer",
-      "stage": "Review update available",
+      "stage": "Review complete",
       "started_at": "2026-07-29",
-      "state": "open",
+      "state": "closed",
       "tier": "anchor",
       "title": "fix: select compatible LocalModelNodeGroup instead of blindly picking [0]",
-      "updated_at": "2026-10-17T03:11:25Z",
+      "updated_at": "2026-11-21T00:26:58Z",
       "url": "https://github.com/kserve/kserve/pull/5917",
       "workflows": {
         "action_required": 0,
@@ -2063,12 +2055,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 0,
-        "non_failing": 27,
-        "passing": 27,
+        "non_failing": 32,
+        "passing": 32,
         "pending": 0,
-        "skipped": 9,
-        "successful": 18,
-        "total": 29,
+        "skipped": 13,
+        "successful": 19,
+        "total": 34,
         "unexpected_failures": [
           "CLAAssistant",
           "CLAAssistant"
@@ -2094,7 +2086,7 @@
       "state": "open",
       "tier": "anchor",
       "title": "fix(langchain): don't record exception events for control-flow signals",
-      "updated_at": "2026-11-12T07:49:49Z",
+      "updated_at": "2026-11-24T05:28:00Z",
       "url": "https://github.com/Arize-ai/openinference/pull/3545",
       "workflows": {
         "action_required": 0,
@@ -2195,12 +2187,12 @@
       "repository": "oam-dev/cluster-gateway",
       "review_url": null,
       "role": "author",
-      "stage": "Issue open",
+      "stage": "Issue closed",
       "started_at": "2026-07-13",
-      "state": "open",
+      "state": "closed",
       "tier": "legacy",
       "title": "Security: managed credential must override inbound Authorization on proxy requests",
-      "updated_at": "2026-07-13T01:16:15Z",
+      "updated_at": "2026-11-21T10:03:55Z",
       "url": "https://github.com/oam-dev/cluster-gateway/issues/170",
       "workflows": {
         "action_required": 0,
@@ -2724,12 +2716,12 @@
       "repository": "argoproj/argo-cd",
       "review_url": null,
       "role": "participant",
-      "stage": "Issue open",
+      "stage": "Issue closed",
       "started_at": "2026-04-16",
-      "state": "open",
+      "state": "closed",
       "tier": "legacy",
       "title": "CLI: add possibility to diff the desired state instead of the live state",
-      "updated_at": "2026-04-16T21:18:47Z",
+      "updated_at": "2026-11-24T19:18:53Z",
       "url": "https://github.com/argoproj/argo-cd/issues/21059",
       "workflows": {
         "action_required": 0,
@@ -3222,7 +3214,7 @@
     "authored_pull_requests": 10,
     "decided_pull_requests": 7,
     "excluded_administrative_gates": 2,
-    "external_reviews": 22,
+    "external_reviews": 21,
     "goals": {
       "external_reviews": 12,
       "landing_rate_percent": 70,
@@ -3231,7 +3223,7 @@
     },
     "landing_rate_percent": 57,
     "merged_pull_requests": 4,
-    "open_pull_requests": 2,
+    "open_pull_requests": 1,
     "username": "gnanirahulnutakki",
     "window_days": 90,
     "window_end": "2026-10-20",
@@ -3247,5 +3239,5 @@
     "next_eligible_at": null,
     "window_hours": 24
   },
-  "state_changed_at": "2026-11-17T22:57:45+00:00"
+  "state_changed_at": "2026-12-01T05:51:46+00:00"
 }
