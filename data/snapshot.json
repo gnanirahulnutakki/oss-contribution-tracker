@@ -248,12 +248,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 3,
-        "non_failing": 28,
-        "passing": 28,
+        "non_failing": 27,
+        "passing": 27,
         "pending": 0,
         "skipped": 11,
-        "successful": 14,
-        "total": 28,
+        "successful": 13,
+        "total": 27,
         "unexpected_failures": []
       },
       "draft": false,
@@ -1790,12 +1790,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 0,
-        "non_failing": 68,
-        "passing": 68,
+        "non_failing": 66,
+        "passing": 66,
         "pending": 0,
         "skipped": 8,
-        "successful": 60,
-        "total": 68,
+        "successful": 58,
+        "total": 66,
         "unexpected_failures": []
       },
       "draft": false,
@@ -1818,7 +1818,7 @@
       "state": "closed",
       "tier": "anchor",
       "title": "fix(accounts): enforce the last-admin invariant atomically on delete",
-      "updated_at": "2026-07-29T00:07:54Z",
+      "updated_at": "2026-07-29T00:15:53Z",
       "url": "https://github.com/omnigent-ai/omnigent/pull/3304",
       "workflows": {
         "action_required": 0,
@@ -3239,5 +3239,5 @@
     "next_eligible_at": null,
     "window_hours": 24
   },
-  "state_changed_at": "2026-12-01T05:51:46+00:00"
+  "state_changed_at": "2026-12-02T13:09:07+00:00"
 }
