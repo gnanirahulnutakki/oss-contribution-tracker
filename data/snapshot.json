@@ -2112,12 +2112,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 0,
-        "non_failing": 39,
-        "passing": 39,
+        "non_failing": 38,
+        "passing": 38,
         "pending": 0,
         "skipped": 4,
-        "successful": 35,
-        "total": 39,
+        "successful": 34,
+        "total": 38,
         "unexpected_failures": []
       },
       "draft": false,
@@ -3239,5 +3239,5 @@
     "next_eligible_at": null,
     "window_hours": 24
   },
-  "state_changed_at": "2026-12-02T13:09:07+00:00"
+  "state_changed_at": "2026-12-04T22:35:13+00:00"
 }
