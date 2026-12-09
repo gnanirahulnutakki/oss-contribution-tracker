@@ -3214,7 +3214,7 @@
     "authored_pull_requests": 10,
     "decided_pull_requests": 7,
     "excluded_administrative_gates": 2,
-    "external_reviews": 21,
+    "external_reviews": 22,
     "goals": {
       "external_reviews": 12,
       "landing_rate_percent": 70,
@@ -3239,5 +3239,5 @@
     "next_eligible_at": null,
     "window_hours": 24
   },
-  "state_changed_at": "2026-12-04T22:35:13+00:00"
+  "state_changed_at": "2026-12-09T01:22:37+00:00"
 }
