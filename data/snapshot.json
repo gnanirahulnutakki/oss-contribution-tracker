@@ -1539,12 +1539,12 @@
       "repository": "confident-ai/deepeval",
       "review_url": "https://github.com/confident-ai/deepeval/pull/2950#discussion_r3708697090",
       "role": "reviewer",
-      "stage": "Review submitted",
+      "stage": "Review complete",
       "started_at": "2026-07-24",
-      "state": "open",
+      "state": "closed",
       "tier": "anchor",
       "title": "fix(openai): apply prompt-caching discount to GPTModel cost calculation",
-      "updated_at": "2026-08-04T00:57:43Z",
+      "updated_at": "2026-12-16T01:39:13Z",
       "url": "https://github.com/confident-ai/deepeval/pull/2950",
       "workflows": {
         "action_required": 0,
@@ -1569,12 +1569,12 @@
       "checks": {
         "expected_gates": [],
         "neutral": 0,
-        "non_failing": 1,
-        "passing": 1,
+        "non_failing": 2,
+        "passing": 2,
         "pending": 0,
         "skipped": 0,
-        "successful": 1,
-        "total": 1,
+        "successful": 2,
+        "total": 2,
         "unexpected_failures": []
       },
       "draft": false,
@@ -3214,7 +3214,7 @@
     "authored_pull_requests": 10,
     "decided_pull_requests": 7,
     "excluded_administrative_gates": 2,
-    "external_reviews": 22,
+    "external_reviews": 21,
     "goals": {
       "external_reviews": 12,
       "landing_rate_percent": 70,
@@ -3239,5 +3239,5 @@
     "next_eligible_at": null,
     "window_hours": 24
   },
-  "state_changed_at": "2026-12-13T06:01:01+00:00"
+  "state_changed_at": "2026-12-16T07:26:03+00:00"
 }
