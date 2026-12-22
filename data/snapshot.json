@@ -265,7 +265,7 @@
       "linked_issue": {
         "assignees": [],
         "number": 8773,
-        "state": "open"
+        "state": "closed"
       },
       "merged_at": null,
       "next_action": "Ready on unchanged head 12202063 after all 28 checks completed non-failing and Codex found no major issues. GitHub denied the fork author's Copilot review request for lack of repository permission; wait for human review or a concrete request without pinging.",
@@ -3214,7 +3214,7 @@
     "authored_pull_requests": 10,
     "decided_pull_requests": 7,
     "excluded_administrative_gates": 2,
-    "external_reviews": 21,
+    "external_reviews": 20,
     "goals": {
       "external_reviews": 12,
       "landing_rate_percent": 70,
@@ -3239,5 +3239,5 @@
     "next_eligible_at": null,
     "window_hours": 24
   },
-  "state_changed_at": "2026-12-16T07:26:03+00:00"
+  "state_changed_at": "2026-12-22T20:55:10+00:00"
 }
